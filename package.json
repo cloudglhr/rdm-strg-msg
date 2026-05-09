@@ -1,0 +1,16 @@
+{
+  "name": "rdm-strg-msg",
+  "version": "1.0.0",
+  "description": "Random string messages",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "bin": {
+    "rdm-strg-msg": "./bin/global.js"
+  },
+  "preferGlobal": true
+}
